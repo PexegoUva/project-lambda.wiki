@@ -1,7 +1,7 @@
 ## Project Lambda
 
 ### Architecture
-I'm going to use **Clean Architecture** for the whole project as I really like the way you build and APP around it. Fernando Cejas has a lot of content speaking about it. I have picked some ideas from this post [Architecting Android...Reloaded](https://fernandocejas.com/2018/05/07/architecting-android-reloaded/) as I found it quite interesting.
+I'm going to use **Clean Architecture** for the whole project as I really like the way you build and APP around it. Fernando Cejas has a lot of content speaking about it. I have picked some ideas from this post [Architecting Android...Reloaded](https://fernandocejas.com/2018/05/07/architecting-android-reloaded/) as I find it quite interesting.
 
 As a brief explanation, I will use a couple of patterns to supply needs in each layer. I will use **MVP** (model-view-presenter) in the **Presentation layer** to avoid dependencies between views and domain objects (as we want to have a clear boundary between both layers).
 For the Domain layer, I'm going to use **Interactors (use cases)** to connect **Presentation layer** with the **Domain layer**, those classes will use a functional approach to receive responses from **Data layer**.
