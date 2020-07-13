@@ -9,7 +9,7 @@ And for the **Data layer**, I have picked the **Repository pattern** because in 
 
 Clean architecture image example (showing boundaries between layers):
 
-![clean architecture](https://i.ibb.co/BT9f2Sw/Clean-Architecture.jpg)
+![clean architecture](https://i.imgur.com/zSsVd3O.jpg)
 
 * [Presentation layer - MVP](presentation-layer-mvp)
 * [Domain layer - Interactors](domain-layer-interactors)
