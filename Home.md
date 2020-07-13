@@ -7,6 +7,10 @@ As a brief explanation, I will use a couple of patterns to supply needs in each 
 For the Domain layer, I'm going to use **Interactors (use cases)** to connect **Presentation layer** with the **Domain layer**, those classes will use a functional approach to receive responses from **Data layer**.
 And for the **Data layer**, I have picked the **Repository pattern** because in this example I'm going to need information from "network" (knowing that those calls are going to be faked) and DB (I will use SharedPreferences to store `session-token`) so I will be able to make this process transparent and also to connect this layer with the Domain one by making use of UseCases (using functional programming to manage data responses and avoid error management in this layer, as I will encapsulate responses in functional objects).
 
+Clean architecture image example (showing boundaries between layers):
+
+![clean architecture](https://i.ibb.co/BT9f2Sw/Clean-Architecture.jpg)
+
 * [Presentation layer - MVP](presentation-layer-mvp)
 * [Domain layer - Interactors](domain-layer-interactors)
 * [Data layer - Repository](data-layer-repository)
