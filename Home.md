@@ -22,8 +22,8 @@ Clean architecture image example (showing boundaries between layers):
 ### Project tools
 
 #### Project quality
-* [Detekt](https://github.com/detekt/detekt)
-* [Jacoco](https://www.jacoco.org/)
+* [Detekt](detekt-lint)
+* [Jacoco](jacoco-code-coverage)
 * [CanaryLeak](https://square.github.io/leakcanary/getting_started/)
 
 #### CI/CD (Continuous integrations/Continuous delivery)
