@@ -19,4 +19,14 @@ Clean architecture image example (showing boundaries between layers):
 
 * [Error management - Functional approach](error-management-functional)
 
+### Project tools
 
+#### Project quality
+* [Detekt](https://github.com/detekt/detekt)
+* [Jacoco](https://www.jacoco.org/)
+* [CanaryLeak](https://square.github.io/leakcanary/getting_started/)
+
+#### CI/CD (Continuous integrations/Continuous delivery)
+* [Travis CI](travis-ci)
+* [Codeclimate](https://codeclimate.com/)
+* [Codecov](https://codecov.io/)
