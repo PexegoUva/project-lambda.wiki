@@ -4,6 +4,7 @@ I'm using [Koin](https://insert-koin.io/) as the Dependency Injection framework.
 
 I think that I can explain how I'm using Koin by providing code examples:
 
+![koin initialization](https://i.imgur.com/c1b6mwA.png)
 
 In this image, you can see that I'm initializing Koin when the Application starts, so by doing this and providing all the modules of the APP, I will be able to initialize every object needed, so for example I will have available the `LoginPresenter` in the `LoginActivity` without the need of using the constructor in the code, just like that:
 
