@@ -19,6 +19,10 @@ Clean architecture image example (showing boundaries between layers):
 
 * [Error management - Functional approach](error-management-functional)
 
+#### Dependency injection
+
+* [Koin](koin-di)
+
 ### Project tools
 
 #### Project quality
