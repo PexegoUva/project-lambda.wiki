@@ -1,5 +1,5 @@
 #### Description
-[Jacoco]() is a framework to manage `code-coverage` for Java and Kotlin languages. By using this with [Codecov]() we can show how the `code-coverage` is affected on each commit (codecov provides useful bots that add comments to Pull requests like [this one]())
+[Jacoco](https://www.jacoco.org/jacoco/) is a framework to manage `code-coverage` for Java and Kotlin languages. By using this with [Codecov](https://codecov.io/) we can show how the `code-coverage` is affected on each commit (codecov provides useful bots that add comments to Pull requests like [this one]())
 
 To use Jacoco, you just have to config it like this:
 
