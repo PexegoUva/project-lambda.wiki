@@ -31,7 +31,7 @@ To be able to make this process transparent, the `AuthenticationRepository` impl
 As you can see, DataStore is a factory of different kind of Storing systems (Network, Database, Cache etc).
 
 **AuthenticationEntity**
-![entity](https://i.imgur.com/HKkN3xo.png)
+![entity](https://i.imgur.com/1Agg51A.png)
 
 Entity receives information from the data layer, and parse that information to the Domain object.
 
