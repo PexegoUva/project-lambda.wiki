@@ -37,7 +37,7 @@ Example of the final project struture:
 
 #### Project quality
 * [Detekt](detekt-lint)
-* [Jacoco](jacoco-code-coverage)
+* [Jacoco](Jacoco-Test-Coverage)
 * [CanaryLeak](https://square.github.io/leakcanary/getting_started/)
 * [Shot](karumi-shot)
 
