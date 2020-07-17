@@ -1,7 +1,8 @@
-#### Description
+## Description
 [Travis CI](https://travis-ci.org/) is a CI/CD tool that provides easy testing and deployments by making this process automatically.
  
-#### Travis configuration
+### Travis configuration
+#### Travis initialization
 ```
 language: android
 jdk: oraclejdk8
@@ -31,6 +32,7 @@ As you can see, this is the first step of the CI process, where I'm telling Trav
 
 Then I ask for a series of needed componentes like android tools, sdks, Android Virtual devices etc and also giving the ability to accept licenses when installing things.
 
+#### Travis stages
 ```
 stages:
   - name: lint
@@ -71,6 +73,7 @@ PD: I'm doing tests on only one device because in the current state of the proje
 
 To improve this part we can make use of [Firebase lab](https://firebase.google.com/docs/test-lab?hl=es) that will run Acceptance test in a cluster of devices from all the supported APIs and models.
 
+#### Travis deployments
 ```
 deploy:
   - provider: releases
