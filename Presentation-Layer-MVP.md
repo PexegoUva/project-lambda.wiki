@@ -19,16 +19,20 @@ The structure of the Presentation layer is all about boundaries between domain a
 **LoginPresenter**
 ![login presenter](https://i.imgur.com/cCYnF5V.png)
 
-As you can see I'm making use of **Koin** to inject `postLogin` and `storeAccessToken` UseCases, and then it takes care of calling `loginView` and UseCases whenever is needed
+I'm making use of **Koin** to inject `postLogin` and `storeAccessToken` UseCases that will be used to get or send desired information to domain layer.
+
+In the example provided, we have the `signInUser` method that gets click event from the `loginView` and send that information to domain by making use of the UseCase. At the end of the process, the method receives information wrapped in the **Either** object, and then we just need to check what is inside, and manage that case.
 
 **LoginView**
 
 ![login view](https://i.imgur.com/iMOkuAo.png)
 
-As you can see, `loginView` is taking care of actions that happens in the `loginScreen`. For example show Toast message, or moving from `loginActivity` to `logoutActivity` etc
+`loginView` is taking care of actions that happens in the `loginScreen`. For example show Toast message, or moving from `loginActivity` to `logoutActivity` etc
+
+**LoginActivity** implements the View, and then manage everything related to the UI logic.
 
 **AccessTokenModel**
 
 ![authentication model](https://i.imgur.com/NNWO42n.png)
 
-As you can see, it keep information related to the **AccessToken**. By the moment I only care about `sessionToken` but in the future we can add things like `expiration time` , `header things`, `token codifications` etc
+This object keeps information related to the **AccessToken**. By the moment I only care about `sessionToken` but in the future we can add things like `expiration time` , `header things`, `token codifications` etc
