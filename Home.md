@@ -15,6 +15,16 @@ Clean architecture image example (showing boundaries between layers):
 * [Domain layer - Interactors](domain-layer-interactors)
 * [Data layer - Repository](data-layer-repository)
 
+#### Project structure
+
+For the structure of the project, I have decided to have everything behind `app` package, as moving everything to separate packages (simulating each layer) is an unnecessary complication for the current state of the project. About each module, I will put logic per `feature` so everything related to the login will be in the `login` package, everything related to `authentication` in the authentication package etc
+
+The `base` package will contain essentials for the Architecture of the project (like dependency injection, mvp interfaces etc)
+
+Example of the final project struture:
+
+![project-structure](https://i.imgur.com/uVMurVF.png)
+
 #### Error management
 
 * [Error management - Functional approach](error-management-functional)
