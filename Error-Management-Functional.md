@@ -7,7 +7,7 @@ I am using this approach on the Error management because of two main points:
 
 So, the process gets completed by adding [Either](https://arrow-kt.io/docs/0.10/apidocs/arrow-core-data/arrow.core/-either/) to the formula. **Repository** pattern will return this kind of object that contains errors in the Left part of the couple, and results in the Right part so we will be able to make use of [fold]() to check what is inside at the Presentation layer, and then manage errors or success depending on the situation.
 
-#### Code example
+#### Code example
 ![service try](https://i.imgur.com/3qI2RKG.png)
 
 Here you can see that I'm making use of Try to wrap the fake `authenticationRepository` call, that may throw an exception if email or password are incorrect.
