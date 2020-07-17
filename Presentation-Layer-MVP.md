@@ -6,4 +6,12 @@ A good image explaining what MVP does:
 
 #### Structure example
 
+The structure of the Presentation layer is all about boundaries between domain and presentation. As you can see in the image, we have the next main classes:
+
+ - **Presenter** (in this case `loginPresenter`) that will connect views with domain logic.
+ - **View** (in this case `loginView`) that will manage every UI related things, like showing errors, moving from Screens etc
+ - **Model** (in this case `accessTokenModel`) that will take care of information showed in the view (by updating it, storing new info etc)
+
+![presentation layer](https://i.imgur.com/Tpj3dW4.png)
+
 #### Code example
