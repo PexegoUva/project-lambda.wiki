@@ -10,7 +10,7 @@ The structure of the Presentation layer is all about boundaries between domain a
 
  - **Presenter** (in this case `loginPresenter`) that will connect views with domain logic.
  - **View** (in this case `loginView`) that will manage every UI related things, like showing errors, moving from Screens etc
- - **Model** (in this case `accessTokenModel`) that will take care of information showed in the view (by updating it, storing new info etc)
+ - **Model** (in this case `accessTokenModel`) that will take care of information presented in the view (by updating it, storing new info etc)
 
 ![presentation layer](https://i.imgur.com/Tpj3dW4.png)
 
