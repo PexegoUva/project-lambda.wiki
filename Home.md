@@ -40,6 +40,7 @@ Example of the final project struture:
 * [Jacoco](Jacoco-Test-Coverage)
 * [CanaryLeak](https://square.github.io/leakcanary/getting_started/)
 * [Shot](karumi-shot)
+* [Testing](project-testing)
 
 #### CI/CD (Continuous integrations/Continuous delivery)
 * [Travis CI](travis-ci)
