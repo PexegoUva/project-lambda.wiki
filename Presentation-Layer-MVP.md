@@ -15,3 +15,8 @@ The structure of the Presentation layer is all about boundaries between domain a
 ![presentation layer](https://i.imgur.com/Tpj3dW4.png)
 
 #### Code example
+
+**LoginPresenter**
+![login presenter](https://i.imgur.com/cCYnF5V.png)
+
+As you can see I'm making use of **Koin** to inject `postLogin` and `storeAccessToken` UseCases, and then it takes care of calling `loginView` and UseCases whenever is needed
