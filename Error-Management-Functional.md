@@ -5,7 +5,7 @@ I am using this approach on the Error management because of two main points:
 1. Error logic should not be managed during the process, but to tell user something unexpected is happening. This means that I want to take care of exceptions in the Presentation layer, and make this process kind of transparent in the rest of the layers.
 2. Atomic logic. This means that I am sure that every code calls will be executed, no matter what (db errors, endpoint exceptions etc) as I will always wrap exceptions using [Try](https://arrow-kt.io/docs/0.10/apidocs/arrow-core-data/arrow.core/-try/) objects.
 
-So, the process gets completed by adding [Either](https://arrow-kt.io/docs/0.10/apidocs/arrow-core-data/arrow.core/-either/) to the formula. **Repository** pattern will return this kind of object that contains errors in the Left part of the couple, and results in the Right part so we will be able to make use of [fold]() to check what is inside at the Presentation layer, and then manage errors or success depending on the situation.
+So, the process gets completed by adding [Either](https://arrow-kt.io/docs/0.10/apidocs/arrow-core-data/arrow.core/-either/) to the formula. **Repository** pattern will return this kind of object that contains errors in the Left part of the couple, and results in the Right part so we will be able to make use of [fold](https://arrow-kt.io/docs/0.10/optics/fold/) to check what is inside at the Presentation layer, and then manage errors or success depending on the situation.
 
 #### Code example
 ![service try](https://i.imgur.com/3qI2RKG.png)
