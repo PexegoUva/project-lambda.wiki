@@ -29,6 +29,7 @@ Clean architecture image example (showing boundaries between layers):
 * [Detekt](detekt-lint)
 * [Jacoco](jacoco-code-coverage)
 * [CanaryLeak](https://square.github.io/leakcanary/getting_started/)
+* [Shot](karumi-shot)
 
 #### CI/CD (Continuous integrations/Continuous delivery)
 * [Travis CI](travis-ci)
